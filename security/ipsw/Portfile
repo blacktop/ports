@@ -3,7 +3,7 @@
 PortSystem          1.0
 PortGroup           golang 1.0
 
-go.setup            github.com/blacktop/ipsw 3.1.749 v
+go.setup            github.com/blacktop/ipsw 3.1.750 v
 github.tarball_from archive
 revision            0
 
@@ -19,9 +19,9 @@ installs_libs       no
 license             MIT
 maintainers         https://github.com/blacktop
 
-checksums           rmd160  ab4f0c3a7d8413337b53dc1002d985e0cc471416 \
-                    sha256  4d64c61e65f23d1182709b2f74310732e443a7fd847c3e03db1a9e6d2f52c867 \
-                    size    13572821
+checksums           rmd160  95b200aa5265c3f6ee0665c1ada4da112de97e27 \
+                    sha256  46c8a6cb3699a99dff1b305ae175bc59efa1def3fce2173bc511bd2622520ac8 \
+                    size    13593625
 
 # Allow deps to be fetched at build-time.
 build.env-delete    GO111MODULE=off GOPROXY=off CGO_ENABLED=1
